@@ -1,0 +1,16 @@
+.menu-item{
+    display: flex;
+    align-items: center;
+    background-color: bisque;
+}
+
+.text{
+    margin-left: 30px;
+}
+
+.price{
+    text-align: justify;
+    font-size: 25px;
+    color: orange;
+    font-weight: bold;
+}
